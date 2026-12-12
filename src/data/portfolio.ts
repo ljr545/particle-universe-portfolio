@@ -147,6 +147,49 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
   works: [
     // ==================== 视觉星 (Visual) ====================
     {
+      id: 'visual-ethereal-shard-sword',
+      moduleId: 'visual',
+      title: '碎星 · 空灵碎晶剑（Ethereal Shard Sword）',
+      subtitle: '100 片对称水晶碎刃 3D 视觉渲染与手势实时互动',
+      year: '2026',
+      role: '三维造型 / 材质渲染 / 实时交互开发',
+      tools: ['Three.js', 'Blender Cycles', 'MediaPipe Hands', 'TypeScript'],
+      tags: ['3D视觉', '水晶渲染', '手势交互'],
+      featuredInUniverse: true,
+      cover: './works/visual/ethereal-shard-sword-cover.jpg',
+      mediaType: 'interactive',
+      liveUrl: 'https://ljr545.github.io/ethereal-shard-sword/',
+      repoUrl: 'https://github.com/ljr545/ethereal-shard-sword',
+      summary:
+        '基于 Three.js + MediaPipe Hands 与无头 Blender Cycles 4K 渲染管线打造的 3D 水晶碎刃长剑：100 片严格左右对称的石英碎刃可随单手手势张合化作淡蓝星云或合拢闪光成剑，并支持 111 零件拆解与 .glb 导出。',
+      sections: [
+        {
+          heading: '精密几何与 100 片对称碎刃结构',
+          body: '上下等宽纤细直刃搭配外凸两段折角上剑尖、尖对尖悬空八面体剑柄，以及单侧弧线上 6 片切线外指的浮晶护手；100 片碎刃（1 上剑尖 + 6 中脊菱晶 + 1 下剑尖 + 46 对镜像碎刃）严格零缝隙拼合。',
+          bullets: [
+            '完全合拢瞬间触发斜裂纹高光闪烁与星芒光爆特效',
+            '通过纯数学 / SAT 防碰撞预验算与 BVH 三维质检保障零件无穿插',
+          ],
+          image: './works/visual/ethereal-shard-sword-hero45.jpg',
+          caption: '45° 英雄视图（Cycles 256 采样 4K 渲染）',
+        },
+        {
+          heading: '高透石英色散材质与照片级渲染',
+          body: '离线渲染采用 Cycles OPTIX 256 采样、24 弹射、3 通道 RGB 柯西色散与 Volume Absorption 物理吸光及内部冰裂细节；网页端实时还原高透石英折射、棱镜色散与三层灵尘星云粒子。',
+          image: './works/visual/ethereal-shard-sword-macro.jpg',
+          caption: '晶体切面与内部冰裂微距细节',
+        },
+        {
+          heading: '本地离线手势互动与 3D 模型导出',
+          body: '接入本地加载的 MediaPipe 单手手势识别（不上传任何画面），五指张开即可将长剑分解为缓慢旋转的水晶星云，握拳合拢成剑；支持鼠标与滑块完整兜底，以及一键切换「Blender 100 片拆解」和按当前姿态导出纯净 .glb 模型。',
+        },
+      ],
+      gallery: [
+        './works/visual/ethereal-shard-sword-hero45.jpg',
+        './works/visual/ethereal-shard-sword-macro.jpg',
+      ],
+    },
+    {
       id: 'visual-atlas-poster',
       moduleId: 'visual',
       title: '山海风物 · 地域视觉提取系列',
@@ -183,7 +226,7 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
       role: '平面设计师',
       tools: ['InDesign', 'Figma'],
       tags: ['字体排版', '画册', '极简'],
-      featuredInUniverse: true,
+      featuredInUniverse: false,
       mediaType: 'image',
       summary:
         '探索中文黑体与无衬线西文混排时的字重平衡、行距呼吸感及多栏编排，形成一套高可读性的长文与作品集画册规范。',
