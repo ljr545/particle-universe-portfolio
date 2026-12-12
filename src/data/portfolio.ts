@@ -150,18 +150,18 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
       id: 'visual-ethereal-shard-sword',
       moduleId: 'visual',
       title: '碎星 · 空灵碎晶剑（Ethereal Shard Sword）',
-      subtitle: '100 片对称水晶碎刃 3D 视觉渲染与手势实时互动',
+      subtitle: '100 片对称水晶碎刃 · GPU 4 弹射 BVH 实时光追折射与手势互动',
       year: '2026',
-      role: '三维造型 / 材质渲染 / 实时交互开发',
-      tools: ['Three.js', 'Blender Cycles', 'MediaPipe Hands', 'TypeScript'],
-      tags: ['3D视觉', '水晶渲染', '手势交互'],
+      role: '三维造型 / 光追着色器 / 实时交互开发',
+      tools: ['Three.js', 'three-mesh-bvh', 'GLSL', 'Blender Cycles', 'MediaPipe Hands'],
+      tags: ['3D视觉', '实时光追', '水晶渲染', '手势交互'],
       featuredInUniverse: true,
       cover: './works/visual/ethereal-shard-sword-cover.jpg',
       mediaType: 'interactive',
       liveUrl: 'https://ljr545.github.io/ethereal-shard-sword/',
       repoUrl: 'https://github.com/ljr545/ethereal-shard-sword',
       summary:
-        '基于 Three.js + MediaPipe Hands 与无头 Blender Cycles 4K 渲染管线打造的 3D 水晶碎刃长剑：100 片严格左右对称的石英碎刃可随单手手势张合化作淡蓝星云或合拢闪光成剑，并支持 111 零件拆解与 .glb 导出。',
+        '基于 Three.js、three-mesh-bvh GPU 4 弹射光线追踪折射着色器、MediaPipe Hands 与无头 Blender Cycles 4K 渲染管线打造的 3D 水晶碎刃长剑：100 片严格对称的纯净高透石英碎刃搭配珠宝棚 HDR 与黑曜暗穹背景，可随单手手势张合化作星云或合拢闪光成剑，并支持 111 零件拆解与 .glb 导出。',
       sections: [
         {
           heading: '精密几何与 100 片对称碎刃结构',
@@ -174,14 +174,18 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
           caption: '45° 英雄视图（Cycles 256 采样 4K 渲染）',
         },
         {
-          heading: '高透石英色散材质与照片级渲染',
-          body: '离线渲染采用 Cycles OPTIX 256 采样、24 弹射、3 通道 RGB 柯西色散与 Volume Absorption 物理吸光及内部冰裂细节；网页端实时还原高透石英折射、棱镜色散与三层灵尘星云粒子。',
+          heading: 'GPU 4 弹射 BVH 实时光追折射与离线 4K 光学渲染',
+          body: '网页端基于 three-mesh-bvh 实现 GPU 4 弹射实时光线追踪水晶折射着色器，结合柯西色散、Beer-Lambert 物理吸光、珠宝棚 HDR 天穹与黑曜深空背景，实现无彩虹伪影的纯净透视折射质感；离线渲染同步采用 Cycles OPTIX 256 采样 / 24 弹射 / 内部冰裂细节。',
+          bullets: [
+            '实时网页版已同步最新纯净透视石英折射与黑曜暗穹背景（点击上方「在线体验 ↗」直达）',
+            '支持一键切换「Blender 100 片拆解」检视全部 111 个独立零件编号',
+          ],
           image: './works/visual/ethereal-shard-sword-macro.jpg',
           caption: '晶体切面与内部冰裂微距细节',
         },
         {
           heading: '本地离线手势互动与 3D 模型导出',
-          body: '接入本地加载的 MediaPipe 单手手势识别（不上传任何画面），五指张开即可将长剑分解为缓慢旋转的水晶星云，握拳合拢成剑；支持鼠标与滑块完整兜底，以及一键切换「Blender 100 片拆解」和按当前姿态导出纯净 .glb 模型。',
+          body: '接入本地加载的 MediaPipe 单手手势识别（不上传任何画面），五指张开即可将长剑分解为缓慢旋转的水晶星云，握拳合拢成剑；支持鼠标与滑块完整兜底，以及按当前姿态一键导出纯净 .glb 模型。',
         },
       ],
       gallery: [
