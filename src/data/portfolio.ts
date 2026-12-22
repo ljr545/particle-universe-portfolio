@@ -158,6 +158,8 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
       featuredInUniverse: true,
       cover: './works/visual/ethereal-shard-sword-cover.jpg',
       mediaType: 'interactive',
+      duration: '00:10',
+      videoUrl: './works/visual/suixing-snowpeak-cinema-4k.mp4',
       liveUrl: 'https://ljr545.github.io/ethereal-shard-sword/',
       repoUrl: 'https://github.com/ljr545/ethereal-shard-sword',
       summary:
@@ -191,6 +193,53 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
       gallery: [
         './works/visual/ethereal-shard-sword-hero45.jpg',
         './works/visual/ethereal-shard-sword-macro.jpg',
+        './works/visual/suixing-snowpeak-cover.jpg',
+      ],
+    },
+    {
+      id: 'visual-suixing-cinema',
+      moduleId: 'visual',
+      title: '碎星 · 日照金山 4K 电影概念短片',
+      subtitle: 'Blender 5.3 Cycles 光学色散 · 魔刀千刃式碎刃拉链归位与定制音效',
+      year: '2026',
+      role: '三维动画 / 镜头语言 / 渲染与声音设计',
+      tools: ['Blender 5.3 Cycles', 'OptiX', 'Python', 'FFmpeg', '实录拟音'],
+      tags: ['3D视觉', '概念短片', '水晶渲染', '4K视频'],
+      featuredInUniverse: true,
+      cover: './works/visual/suixing-snowpeak-cover.jpg',
+      mediaType: 'video',
+      duration: '00:10',
+      videoUrl: './works/visual/suixing-snowpeak-cinema-4k.mp4',
+      liveUrl: 'https://ljr545.github.io/ethereal-shard-sword/',
+      repoUrl: 'https://github.com/ljr545/ethereal-shard-sword',
+      summary:
+        '以自制「碎星剑」原模型置入 8K 日照金山雪峰实景环境，通过 Blender 5.3 Cycles 原生柯西色散、微倒角切面与 6 段电影运镜，完整演绎百片晶刃 3D 涡流散裂、剑柄至剑尖依次磁吸归位与清脆冷钢晶鸣的 10 秒 4K 概念短片。',
+      sections: [
+        {
+          heading: '光学色散材质与雪峰实景融合',
+          body: '保留 100 片对称水晶碎刃的真实几何倒角与内裂层，使用 Blender 5.3 Principled BSDF 物理色散与分级 Beer-Lambert 透光衰减，让日照金山的暖金峰脊与冷蓝高空在晶面内部产生真实虹彩折射。',
+          bullets: [
+            '原生 4K（3840×2160）24fps Cycles OptiX 渲染，网页版采用 H.264 High 4K 精压 faststart 直播',
+            '6 片浮晶护手随镜头节奏微幅悬浮呼吸，增强近景微距纵深感',
+          ],
+          image: './works/visual/suixing-snowpeak-dispersion.jpg',
+          caption: '微距镜头下的晶体切面虹彩与雪山虚化背景',
+        },
+        {
+          heading: '六段电影运镜与魔刀式依次归位',
+          body: '结合二阶弹簧阻尼跟焦与自然手持呼吸，串联低机位仰拍、78mm 倾斜微距、崩裂甩镜、S 弯穿行、剑柄到剑尖的拉链式逐片合拢与升格摇臂收尾，并按每一片碎刃的精确落位帧同步定制实录晶钢拟音与剑鸣。',
+          bullets: [
+            '3 股 3D Curl-Noise 涡流轨迹避免散裂阶段机械感',
+            '归位阶段 100 片晶刃按剑柄至剑尖次序逐片磁吸锁合，尾帧清亮剑鸣收束',
+          ],
+          image: './works/visual/suixing-snowpeak-finale.jpg',
+          caption: '百片晶刃归位成剑后的日照金山定格画面',
+        },
+      ],
+      gallery: [
+        './works/visual/suixing-snowpeak-cover.jpg',
+        './works/visual/suixing-snowpeak-dispersion.jpg',
+        './works/visual/suixing-snowpeak-finale.jpg',
       ],
     },
     {
@@ -202,7 +251,7 @@ export const PORTFOLIO_CONFIG: PortfolioConfig = {
       role: '主视觉设计 / 版式排版',
       tools: ['Figma', 'Illustrator', 'Photoshop'],
       tags: ['海报设计', '品牌系统', '文化视觉'],
-      featuredInUniverse: true,
+      featuredInUniverse: false,
       mediaType: 'image',
       summary:
         '围绕山川、气候与在地手工艺提炼高辨识度色板与几何纹样，构建适用于展览海报、导视与文创包装的统一视觉语言。',

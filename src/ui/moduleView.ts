@@ -276,12 +276,13 @@ export class ModuleView {
     heroMedia.className = 'detail-hero-media';
     const coverSrc = resolveWorkCover(work);
 
-    if (work.mediaType === 'video' && work.videoUrl) {
+    if (work.videoUrl) {
       const video = document.createElement('video');
       video.src = work.videoUrl;
       video.poster = coverSrc;
       video.controls = true;
       video.playsInline = true;
+      video.preload = 'metadata';
       heroMedia.appendChild(video);
     } else {
       const img = document.createElement('img');
